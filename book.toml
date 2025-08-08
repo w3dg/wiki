@@ -3,3 +3,17 @@ authors = ["w3dg"]
 language = "en"
 src = "src"
 title = "DG's Wiki"
+
+[build]
+build-dir = "public"
+create-missing = true
+
+[output.html]
+# mathjax-support = true # https://rust-lang.github.io/mdBook/format/mathjax.html
+default-theme = "light"
+preferred-dark-theme = "coal"
+no-section-label = true
+git-repository-url = "https://github.com/w3dg/wiki"
+
+[output.html.print]
+enable = false

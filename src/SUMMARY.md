@@ -1,7 +1,15 @@
 # Summary
 
-[Introduction](README.md)
+<!-- https://rust-lang.github.io/mdBook/format/summary.html -->
 
-- [My First Chapter](my-first-chapter.md)
-- [Nested example](nested/README.md)
-    - [Sub-chapter](nested/sub-chapter.md)
+# About
+
+- [About this Wiki](README.md)
+
+# Notes
+
+- [Python]()
+    - [Using uv for Python](notes/py/using-uv.md)
+
+- [Java]()
+    - [Try Catch Finally Edge Case](notes/java/java-try-catch-finally.md)

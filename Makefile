@@ -1,8 +1,8 @@
 build:
-	mdbook build --dest-dir "./public"
+	mdbook build
 
 watch:
-	mdbook serve --open --dest-dir "./public"
+	mdbook serve --open
 
 staticserve: build
 	python3 -m http.server -d ./public
@@ -10,7 +10,7 @@ staticserve: build
 clean:
 	rm -rf public
 
-wrangler-local:
+wrangler-local: build
 	npx wrangler dev
 
 deploy: build
