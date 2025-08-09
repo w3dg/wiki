@@ -8,4 +8,4 @@ I will try to keep this up-to-date from time-to-time.
 
 ---
 
-Built with [mdbook](https://rust-lang.github.io/mdBook/) and hosted on [Cloudflare Workers](https://workers.cloudflare.com/)
+> Built with [mdbook](https://rust-lang.github.io/mdBook/) and hosted on [Cloudflare Workers](https://workers.cloudflare.com/). If you are interested in setting up a site just like this, [here's the quick reference](./about/build-and-deploy.md) to do it.

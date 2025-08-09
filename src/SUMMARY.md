@@ -5,11 +5,12 @@
 # About
 
 - [About this Wiki](README.md)
+- [Build and deploy your own wiki](about/build-and-deploy.md)
 
 # Notes
 
 - [Python]()
-    - [Using uv for Python](notes/py/using-uv.md)
+  - [Using uv for Python](notes/py/using-uv.md)
 
 - [Java]()
-    - [Try Catch Finally Edge Case](notes/java/java-try-catch-finally.md)
+  - [Try Catch Finally Edge Case](notes/java/java-try-catch-finally.md)
