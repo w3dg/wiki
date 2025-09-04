@@ -8,9 +8,13 @@
 - [Build and deploy your own wiki](about/build-and-deploy.md)
 
 # Notes
+- [Index](notes/README.md)
 
 - [Python]()
   - [Using uv for Python](notes/py/using-uv.md)
 
 - [Java]()
   - [Try Catch Finally Edge Case](notes/java/java-try-catch-finally.md)
+
+- [DSA]()
+  - [Tries](notes/dsa/tries.md)
