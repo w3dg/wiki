@@ -1,5 +1,7 @@
 # Tries
 
+> 4th September, 2025
+
 A [Trie](https://en.wikipedia.org/wiki/Trie) (pronounced "try") is a **tree like data structure** that can be particularly useful when working with words and things like autocomplete.
 
 It is a specialized search tree that can be traversed in order to search words from a dictionary or a set efficiently and potentially the rest of the words that can be formed from a search prefix. It is hence also sometimes called a **prefix tree** as we can use the current search term as the prefix of a word and complete the rest based on words in our trie.

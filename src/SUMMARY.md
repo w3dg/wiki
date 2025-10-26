@@ -7,6 +7,10 @@
 - [About this Wiki](README.md)
 - [Build and deploy your own wiki](about/build-and-deploy.md)
 
+# Guides
+
+- [Setup SSH Access](notes/guides/ssh-setup.md)
+
 # Notes
 - [Index](notes/README.md)
 
