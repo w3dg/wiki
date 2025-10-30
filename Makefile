@@ -10,8 +10,8 @@ staticserve: build
 clean:
 	rm -rf public
 
-wrangler-local: build
-	npx wrangler dev
+preview-deploy: build
+	vercel dev
 
 deploy: build
-	npx wrangler deploy
+	vercel --prod
