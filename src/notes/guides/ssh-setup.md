@@ -84,9 +84,27 @@ Generate on the LOCAL machine
 
 [https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 
-Add it to `authorized_keys` on the remote machine
+### Add it to `authorized_keys` on the remote machine
 
-`scp` it or copy it
+1. Use the `ssh-copy-id` command
+
+_It's a shell script actually._
+
+```bash
+ssh-copy-id -i ~/.ssh/id_ed25519.pub user@remote_host
+
+# Or over a different port
+ssh-copy-id -i ~/.ssh/id_ed25519.pub -p 2222 user@remote_host
+```
+
+Copy it over ssh
+
+```bash
+
+cat ~/.ssh/id_ed25519.pub | ssh user@remote_host "mkdir -p ~/.ssh && chmod 700 ~/.ssh && cat >> ~/.ssh/authorized_keys && chmod 600 ~/.ssh/authorized_keys"
+```
+
+Manually copy it
 
 ```bash
 mkdir ~/.ssh
@@ -95,9 +113,17 @@ touch authorized_keys
 echo <copiedcontent> >> authorized_keys
 ```
 
-Now exit and we can log back in without providing any password, it uses our keys to check if we are there or not
+Now exit and we can log back in without providing any password, it uses our keys to check if we are there or not.
 
-### Disable password login via ssh entirely
+### Quick reference for `ssh-copy-id`
+
+- Copy default key `ssh-copy-id user@host`
+- Copy specific key `ssh-copy-id -i ~/.ssh/key.pub user@host`
+- Use non-standard port `ssh-copy-id -p 2222 user@host`
+- Dry run `ssh-copy-id -n user@host`
+- Force copy `ssh-copy-id -f user@host`
+
+## Disable password login via ssh entirely
 
 ![Untitled](./Untitled-2.png)
 
@@ -110,7 +136,7 @@ Now henceforth, we cannot login with a password. Here the public key was for a u
 
 ![Untitled](./Untitled-3.png)
 
-### Disable ssh logins for `root` user
+## Disable ssh logins for `root` user
 
 ```bash
 # /etc/ssh/sshd_config
@@ -121,7 +147,7 @@ PermitRootLogin no
 sudo service restart ssh
 ```
 
-### Firewall
+## Firewall
 
 Lock things down to not expose any more than whats needed
 
