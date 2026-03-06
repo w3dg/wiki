@@ -10,6 +10,8 @@
 # Guides
 
 - [Setup SSH Access](notes/guides/ssh-setup.md)
+- [Useful tips on using SSH](notes/guides/ssh-usage.md)
+- [USeful CLI Snippets](notes/guides/cli-snippets.md)
 
 # Notes
 - [Index](notes/README.md)

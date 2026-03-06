@@ -13,3 +13,9 @@ Following notes are here:
 #### DSA
 
 - [Tries](./dsa/tries.md)
+
+### Guides
+
+- [Setup SSH Access](./guides/ssh-setup.md)
+- [Useful tips on using SSH](./guides/ssh-usage.md)
+- [Useful CLI Snippets](./guides/cli-snippets.md)
