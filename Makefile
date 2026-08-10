@@ -3,8 +3,7 @@ help:
 	@echo watch: Serve the book locally
 	@echo staticserve: Build the book locally and then serves it via a static file server
 	@echo clean: Clean the build folder
-	@echo preview-deploy: Preview the deploy locally via Vercel dev
-	@echo deploy: Deploy to prod
+	@echo push-and-deploy: Pushes to git remote and builds on gh workflows
 
 build:
 	mdbook build
@@ -18,8 +17,11 @@ staticserve: build
 clean:
 	rm -rf public
 
-preview-deploy: build
-	vercel dev
+push-and-deploy: clean
+	git switch main # ensure on main branch
+	git push origin main
+	# wait for actions to complete and publish to gh-pages branch
 
-deploy: build
-	vercel --prod
+lint: clean
+	# vale sync
+	fd --full-path './src' -e md  | xargs vale

@@ -9,12 +9,13 @@ build-dir = "public"
 create-missing = true
 
 [output.html]
-# mathjax-support = true # https://rust-lang.github.io/mdBook/format/mathjax.html
-default-theme = "latte"
+mathjax-support = true # https://rust-lang.github.io/mdBook/format/mathjax.html
+default-theme = "mocha"
 preferred-dark-theme = "mocha"
 no-section-label = true
 git-repository-url = "https://github.com/w3dg/wiki"
 additional-css = ["./theme/catppuccin.css"]
+cname="wiki.dgdev.fyi"
 
 [output.html.print]
 enable = false
